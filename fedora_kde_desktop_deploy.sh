@@ -194,7 +194,7 @@ echo "Updating package repository and installing initial packages..."
 dnf update -y
 dnf install -y https://binaries.webex.com/WebexDesktop-CentOS-Official-Package/Webex.rpm
 dnf install --best --allowerasing -y arj awesome-vim-colorschemes azure-cli brave-browser btrfs-assistant btrfsmaintenance cabextract digikam dolphin-megasync dpkg dropbox falkon fastfetch fprintd-devel gh gimp gimp-data-extras gimp-fourier-plugin gimp-elsamuko gimp-*-filter gimp-help gimp-help-es gimp-*-masks gimp-resynthesizer gimp-*-studio gimpfx-foundry git git-core google-chrome-stable htop hunspell hunspell-es info innoextract kate kde-l10n-es kdiff3 kdiskmark kget kid3 kleopatra krename krita krusader ksystemlog ktorrent kubernetes-client lha libcurl-devel libdrm-devel libfprint-devel libpciaccess-devel libreoffice-langpack-es libreoffice-help-es libxml2-devel lshw lzma megasync mozilla-ublock-origin nextcloud-client nextcloud-client-dolphin nodejs-bash-language-server openssl-devel okteta perl podman-docker pstoedit python3-dnf-plugin-snapper python3-pip slack snapper teamviewer telegram-desktop tracker unace unrar vim-enhanced @vlc xkill
-dnf remove -y dragon @guest-desktop-agents
+dnf remove -y dragon @guest-desktop-agents skanpage
 echo -e "# Starts terminal with fastfetch at the top\nfastfetch" >> /home/$USER/.bashrc
 
 # Check if the initial installation was successful
